@@ -26,6 +26,12 @@ Git records changes; Terraform plans reconciliation. StudioState combines both c
 ![Creative branches](docs/diagrams/branches.svg)
 
 ## Documentation
+
+**[Current PRD suite (v0.2)](docs/prds/README.md)** — 14 requirements documents, including the flagship Studio Diff plugin and automatic DAW-save checkpoints. This suite supersedes earlier milestone ordering; existing documents below remain background references.
+
+- [Studio Diff / Time Machine](docs/STUDIO_DIFF_VST.md)
+- [Automatic DAW project-save association](docs/prds/07-save-lifecycle.md)
+- [Current implementation roadmap](docs/prds/14-release.md)
 - [Product requirements](docs/PRODUCT.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Capture and restore](docs/RESTORE.md)
