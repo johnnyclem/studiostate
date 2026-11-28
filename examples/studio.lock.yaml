@@ -1,0 +1,27 @@
+schema: studiostate/v1
+studio: Home Studio
+project: Midnight Drive
+snapshot: f8a21c # illustrative ID
+transport:
+  bpm: 124
+  meter: 4/4
+  clock: ableton-link
+devices:
+  - id: fm1-01
+    model: M-VAVE FM-1
+    firmware: {package: fm1-rompler, version: 1.2.0}
+    state: {format: sysex, artifact: 'sha256:EXAMPLE', evidence: user-supplied}
+    midi: {channel: 2}
+  - id: mpc-01
+    model: Akai MPC Sample
+    firmware: {version: '1.4'}
+    project: midnight-drums
+    assets: ['sha256:EXAMPLE']
+  - id: neonlink
+    model: NeonLink
+routing:
+  - {source: neonlink, destination: fm1-01, channel: 2}
+  - {source: neonlink, destination: mpc-01, channel: 10}
+daw: {application: Ableton Live, project: Midnight.als}
+manual_state:
+  - {device: analog-mixer, reference: mixer-settings.jpg, restore: manual}
